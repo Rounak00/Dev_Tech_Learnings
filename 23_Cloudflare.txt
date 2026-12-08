@@ -1,0 +1,21 @@
+(*) Core things we actaully do in CLOUDFLARE
+
+- DNS management
+- CDN
+- Reverse proxy
+- SSL/TLS
+- WAF(Firewall) and DDoS protection
+- Caching and Cache Rules
+- Workers : Same as AWS Lambda
+- R2 Storage : same like s3 but a lil cheaper
+- KV = Key-value storage. (dynamo db equivalent)
+- D1 = SQL database.
+- queues = same as SQS
+- Pages = Frontend hosting. (AWS s3 + Cloudfront)
+- Tunnel = Securely connect private applications to Cloudflare without opening inbound ports.
+- Workers AI = Same as AWS Bedrock
+
+-------------------------------------------------------------------------------------------------------
+1. DNS Management and Emails - DMARC Management
+2. Redirect have 2 ways single and Bulk
+  
