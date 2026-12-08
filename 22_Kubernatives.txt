@@ -1,0 +1,32 @@
+1. Kubernetes theory at first -->
+ 
+    App already a Containerd - Containerd
+    Containers are handled tool - Orchestrator
+
+Google make it first time as BORG and then Publically launched on 2014 as Kubernetes.
+It is a Container Orchestrator.
+
+Kubernetes cluster -> A Kubernetes Cluster is the complete environment that contains the Control Plane and one or more Worker Nodes 
+                      working together to run and manage containerized applications.
+A Kubernetes cluster can have two types of nodes:
+   1. Control Plane Nodes - Run control plane components and manage the cluster.
+   2. Worker Nodes - Run application Pods.
+It have 2 Major things (A) Control Plane - is the eye of Kubernetes  
+                       (B) Node - Servers or Physical Machines [Pods are each containers]
+
+
+All components of Control Plane : -
+   1. API Server : Main entry point , exposeing the endpoints
+   2. etcd : Database to store control plane dependent Database
+   3. Scheduler : Service Cotainer - The kube-scheduler is responsible for deciding which worker node should run a newly created Pod.
+   4. Controllers : talk with nodes | Runs multiple controllers that monitor the cluster state and continuously work to maintain the desired state.
+   5. Cloud Controller (Optional component): talk with cloudprovider's/ service's
+
+
+All Components of Node : -
+   1. Kubelets : Manager of the node 
+   2. Container d : runtime environment of particular node
+   3. Kube-proxy: Handles Service networking and routes network traffic to the appropriate Pods.
+   4. A Worker Node contains Pods, and each Pod can contain one or more containers.
+
+
